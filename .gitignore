@@ -1,0 +1,29 @@
+# Foundry
+out/
+cache/
+broadcast/
+
+# Node
+node_modules/
+dist/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Frontend
+frontend/dist/
+frontend/node_modules/
+
+# macOS
+.DS_Store
+
+# Git
+.git/
